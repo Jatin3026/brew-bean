@@ -1,0 +1,2 @@
+# Brew & Bean
+A fictional café university project. Open index.html locally or upload all files to a public GitHub repository. In Settings > Pages select Deploy from a branch, main, / (root), Save. The assistant is rule-based, not a generative AI model. Cart is stored locally. Gmail opens drafts for manual sending; no live orders, payments or confirmed bookings. Set a real recipient in the Contact section when needed.
