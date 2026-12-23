@@ -6,14 +6,14 @@
   <meta name="description" content="Brew & Bean — speciality coffee, fresh food and a warm campus café experience.">
   <meta name="theme-color" content="#24170f">
   <title>Brew & Bean | Specialty Café</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c69a67'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='38'%3E☕%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="cat-coffee.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#home" aria-label="Brew and Bean home">
-      <span class="brand-mark">B</span>
+      <img class="brand-mark" src="cat-coffee.svg" alt="">
       <span><strong>Brew & Bean</strong><small>Speciality Café</small></span>
     </a>
     <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Open navigation">☰</button>
@@ -97,7 +97,7 @@
     </section>
   </main>
 
-  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">B</span><span><strong>Brew & Bean</strong><small>Speciality Café</small></span></a><p>Fictional university café · Demo website</p><p>© 2026 Jatin · Brew & Bean</p></footer>
+  <footer><a class="brand footer-brand" href="#home"><img class="brand-mark" src="cat-coffee.svg" alt=""><span><strong>Brew & Bean</strong><small>Speciality Café</small></span></a><p>Fictional university café · Demo website</p><p>© 2026 Jatin · Brew & Bean</p></footer>
   <button id="chatFab" class="chat-fab" aria-label="Open recommendation assistant">☕</button>
   <aside id="chatPanel" class="chat-panel" aria-label="Café assistant" hidden><div class="chat-panel-head"><div><strong>Brew & Bean</strong><span>Menu assistant</span></div><button id="closeChat" type="button" aria-label="Close assistant">×</button></div><div id="fabHistory" class="fab-history" aria-live="polite"><p class="bot-message">Welcome! Tell me what you’re craving.</p></div><div id="fabSuggestions" class="fab-suggestions"></div><form id="fabAsk" class="chat-form"><input id="fabQuestion" placeholder="Ask for a drink…" required><button type="submit" aria-label="Send">→</button></form></aside>
 </body>
